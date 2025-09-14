@@ -1,0 +1,14 @@
+# Random Password Generator Requirements
+# Core dependencies for the password generator
+
+# For GUI clipboard functionality
+pyperclip>=1.8.2
+
+# Note: The following are built-in Python modules and don't need installation:
+# - tkinter (GUI framework)
+# - random (random number generation)
+# - string (string constants)
+# - argparse (command line argument parsing)
+# - sys (system-specific parameters)
+# - threading (threading support)
+# - time (time-related functions)
